@@ -62,5 +62,5 @@ Starting the server now will result in a message informing you that AstralBot wo
 6. Use the OAuth2 URL Builder in the Discord Developer Portal to generate a URL with the `bot` and `applications.command` permissions
 7. Visit the generated URL to have the bot join your Discord server.
 
-> [!NOTE]
+> [!IMPORTANT]
 > As of time of writing (2023-12-20) the Bot needs to be online when it joins your Discord server, otherwise the Slash commands won't be registered. I'm currently looking into resolving this.
