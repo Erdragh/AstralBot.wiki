@@ -6,6 +6,11 @@
 
 2. Put the jar into the `mods` folder on your server.
 3. Download the required dependencies for the version you installed and put them into the `mods` folder as well.
+4. Make sure some mod provides the SQLite database driver. AstralBot itself does not to prevent incompatibilities.
+   
+   On Fabric, you can use [Ledger](https://modrinth.com/mod/ledger), as it includes said database driver.
+   If you don't want to use Ledger or are on Forge and don't have any other mod that provides the driver,
+   you can use [SQLite JDBC](https://modrinth.com/mod/sqlite-jdbc).
 
 > [!NOTE]
 > You can find out what the dependencies of your specific version is by checking the details of the file/version you downloaded on CurseForge/Modrinth. These details will list the dependencies. Make sure to also download the correct versions of the dependencies!
