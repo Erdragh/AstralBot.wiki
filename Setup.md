@@ -26,13 +26,13 @@ Starting the server now will result in a message informing you that AstralBot wo
 
 4. The token must be provided in an [Environment Variable](https://en.wikipedia.org/wiki/Environment_variable) named `DISCORD_TOKEN` for the `java` process running the Minecraft server.
 
-   This can be achieved with different steps on different operating systems. The most commonly used OS for Minecraft servers is Linux, but the following steps should also work on MacOS, as it's a Unix-like system too:
+   This can be achieved with different steps on different operating systems. The most commonly used OS for Minecraft servers is Linux, but the following steps should also work on macOS, as it's a Unix-like system too:
 
    1. **Modify the startup script for your Minecraft server**
 
       The Fabric and Forge server installers provide you with default start scripts, usually called `run.sh` (on Forge) and `start.sh` (on Fabric). This file should contain a call executing `java` with the Minecraft server jar.
 
-      To provide the environment variable, modify it so it looks like this:
+      To provide the environment variable, modify it, so it looks like this:
 
       ```bash
       export DISCORD_TOKEN=<place token here>
