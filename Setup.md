@@ -68,4 +68,4 @@ Starting the server now will result in a message informing you that AstralBot wo
 7. Visit the generated URL to have the bot join your Discord server.
 
 > [!IMPORTANT]
-> As of time of writing (2023-12-20) the Bot needs to be online when it joins your Discord server, otherwise the Slash commands won't be registered. I'm currently looking into resolving this.
+> If the Bot is offline while it joins your server, the Slash Commands will not be registered. The owner of the server needs to write a chat message with `!reload`. Once the bot sends `Reloaded commands for guild` the Slash Commands should be registered.
