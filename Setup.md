@@ -2,7 +2,7 @@
 1. Get the mod jar from it's [Modrinth](https://modrinth.com/mod/astralbot), [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/astralbot) or the [GitHub Releases](https://github.com/Erdragh/AstralBot/releases) page. Make sure to get the one for the Minecraft version and mod loader you intend to use.
 
 > [!NOTE]
-> Currently AstralBot supports *Forge* and *Fabric* on *1.18.2* and *1.20.1*. Porting to different versions and loaders is not a priority for now, but PRs are always welcome. If you want a certain version supported, make an [Issue](https://github.com/Erdragh/AstralBot/issues).
+> Currently AstralBot supports *Forge* and *Fabric* on *1.18.2*, *1.19.2* and *1.20.1*. Porting to different versions and loaders is not a priority for now, but PRs are always welcome. If you want a certain version supported, make an [Issue](https://github.com/Erdragh/AstralBot/issues).
 
 2. Put the jar into the `mods` folder on your server.
 3. Download the required dependencies for the version you installed and put them into the `mods` folder as well.
