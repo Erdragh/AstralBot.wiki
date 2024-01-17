@@ -113,3 +113,14 @@ As a server owner you may want to disable certain commands. To do so, remove
 its name from this list and run `/reload`.
 
 ---
+
+### Whitelist message template
+
+In the `astralbot` folder inside the root directory of the server installation is a file called `whitelist.txt` that
+contains the template for the message shown to users when they're not whitelisted yet.
+
+There are three placeholders that will be replaced with the respective values:
+
+- `{{USER}}`: the Minecraft username that tried to join and will get the message
+- `{{DISCORD}}`: the link to the Discord server as configured in [`discordLink`](#discordlink)
+- `{{CODE}}`: the link code the user needs to use with the `/link` command on Discord
