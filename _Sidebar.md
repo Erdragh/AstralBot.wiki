@@ -7,5 +7,5 @@
 - [Setting up the Linking Process](Linking)
   - [Whitelisting](Linking#whitelisting)
   - [Discord Role](Linking#discord-roles)
-### Configuration
+#### 2. Configuration
 - [Config](Config)
