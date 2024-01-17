@@ -15,10 +15,10 @@ Now players that are not whitelisted by other means (Vanilla whitelist, being an
 
 #### AstralBot as a requirement
 
-To configure account linking as a requirement to be able to join the Minecraft server, see the [Config Option](Config#require-link-for-whitelist). Enabling this will force every player who wants to join the server to have linked their account, regardless of whether they are whitelisted by Vanilla, are an operator, etc.
+To configure account linking as a requirement to be able to join the Minecraft server, see the [`requireLinkForWhiteilst` Config Option](Config#requirelinkforwhitelist). Enabling this will force every player who wants to join the server to have linked their account, regardless of whether they are whitelisted by Vanilla, are an operator, etc.
 
 ### Discord Roles
-AstralBot can, provided it has the permissions to do so, assign a role to linked accounts. This role is stored in the associated [Config Option](), but for convenience can also be set with the `/linkrole` command on Discord.
+AstralBot can, provided it has the permissions to do so, assign a role to linked accounts. This role is stored in the associated [`discordRole` Config Option](Config#discordrole), but for convenience can also be set with the `/linkrole` command on Discord.
 
 > [!NOTE]
 > If you already have a lot of members linked this command may take a while, as it will also assign the role to all users who are linked already.

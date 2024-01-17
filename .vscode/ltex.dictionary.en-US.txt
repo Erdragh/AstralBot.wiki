@@ -1,3 +1,4 @@
 Modrinth
 CurseForge
 AstralBot
+blocklist
