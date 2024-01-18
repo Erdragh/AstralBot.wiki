@@ -21,7 +21,10 @@ AstralBot can be used for whitelisting in two different configurations. Either a
 **Type**: `String`\
 **Default**: `""`
 
-The discord link where the user is supposed to run the `/link` command to whitelist themselves.
+The discord link where the user is supposed to run the [`/link` command](Commands#link) to whitelist themselves.
+
+**See**:
+- [`/link` command](Commands#link)
 
 ---
 
@@ -30,7 +33,11 @@ The discord link where the user is supposed to run the `/link` command to whitel
 **Default**: `-1`
 
 Numeric ID of the Discord text channel where chat messages are synchronized.
-For convenience, this is set when executing the `/chatsync` command.
+For convenience, this is set when executing the [`/chatsync` command](Commands#chatsync).
+
+**See**:
+- [`/chatsync` command](Commands#chatsync)
+- [`discordGuild` Option](#discordguild)
 
 ---
 
@@ -39,7 +46,11 @@ For convenience, this is set when executing the `/chatsync` command.
 **Default**: `-1`
 
 Numeric ID of the Discord guild (server) where the chat messages are synchronized.
-For convenience, this is set when executing the `/chatsync` command.
+For convenience, this is set when executing the [`/chatsync` command](Commands#chatsync).
+
+**See**:
+- [`/chatsync` command](Commands#chatsync)
+- [`discordChannel` Option](#discordchannel)
 
 ---
 
@@ -48,7 +59,10 @@ For convenience, this is set when executing the `/chatsync` command.
 **Default**: `-1`
 
 Numeric ID of the Discord role that is given to linked accounts.
-For convenience, this is configurable with the `/linkrole` command.
+For convenience, this is configurable with the [`/linkrole` command](Commands#linkrole).
+
+**See**:
+- [`/linkrole` command](Commands#linkrole)
 
 ---
 
@@ -110,7 +124,10 @@ The URL blocklist exists to prevent certain URLs from being handled.
 **Default**: List containing the name of all commands the bot supports
 
 As a server owner you may want to disable certain commands. To do so, remove
-its name from this list and run `/reload`.
+its name from this list and run [`/reload`](Commands#reload).
+
+**See**:
+- [`/reload` command](Commands#reload)
 
 ---
 
@@ -123,4 +140,4 @@ There are three placeholders that will be replaced with the respective values:
 
 - `{{USER}}`: the Minecraft username that tried to join and will get the message
 - `{{DISCORD}}`: the link to the Discord server as configured in [`discordLink`](#discordlink)
-- `{{CODE}}`: the link code the user needs to use with the `/link` command on Discord
+- `{{CODE}}`: the link code the user needs to use with the [`/link` command](Commands#link) on Discord
