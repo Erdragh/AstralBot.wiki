@@ -64,6 +64,24 @@ Adding new FAQ files does *not* require a server restart, as the contents of the
 Any `.md` file in the above-mentioned folder will be accessible as an FAQ and its name will be
 suggested as a value for the `id` option. Discord has some special handling of messages with only a link to an image in it, so if you want to send an image as a response to a `/faq` command, just put the URL of the image and nothing else in the `.md` file.
 
+**See**:
+
+- [`/listfaq`](#listfaq)
+
+---
+
+#### `/listfaq`
+**Options**:
+- **`slug`**: `String` (optional, autocompleted)
+
+  Optional search key, narrows the results to only those that include the given input
+
+This command lists all available FAQs. Since discord has a limitation of 25 entries max when autocompleting this can be useful to check which FAQs are available.
+
+**See**:
+
+- [`/faq`](#faq)
+
 ### Player related commands
 
 #### `/link`
@@ -84,6 +102,13 @@ If the whitelist is enabled, this will now allow the Minecraft user to join the 
 ---
 
 #### `/unlink`
+
+**Options**
+- **`user`**: Discord User (optional)
+
+  The user that will be unlinked. If not provided, the command issuer will be used.
+
+  When unlinking someone else you need to have the `MODERATE_MEMBERS` permission.
 
 This unlinks the caller's Discord user from the previously linked Minecraft user.
 If the whitelist is enabled, this may now prevent the Minecraft user joining the server.
@@ -156,3 +181,15 @@ Normally always available:
 - Memory usage of the Java Heap
 - Memory usage of Java outside the Heap
 - Total memory usage of the JVM out of the memory it is allowed to use (`-Xmx`)
+
+### Fun commands
+
+#### `/headpat`
+
+**Options**:
+
+- **`user`**: Discord User (required)
+
+  The user whose avatar will be headpat.
+
+This command allows you to headpat any Discord user. It will create a GIF and send it.

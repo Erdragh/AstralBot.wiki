@@ -6,6 +6,49 @@ The most basic options for AstralBot are stored in the config file in the usual 
 
 ---
 
+#### `token`
+**Type**: `String`\
+**Default**: `""`
+
+Discord token for the bot. Can also be supplied via `DISCORD_TOKEN` environment variable.
+
+---
+
+#### `webhook.url`
+**Type**: `String`\
+**Default**: `""`
+
+URL to the webhook where the messages will be sent from. Can be left empty, in which case the Bot will choose the first one available and create one
+if none exist.
+
+---
+
+#### `webhook.enabled`
+**Type**: `boolean`\
+**Default**: `true`
+
+Whether to use the configured webhook for sending messages from MC to Discord.
+
+---
+
+#### `webhook.useLinked`
+**Type**: `boolean`\
+**Default**: `false`
+
+Whether to imitate user's linked Discord accounts when sending messages from MC to Discord. This means that the Discord user's avatar will be used
+instead of their Minecraft Head.
+
+---
+
+#### `webhook.mcAvatarUrl`
+**Type**: `String`\
+**Default**: `"https://mc-heads.net/head/{{uuid}}"`
+
+API that returns images based on Minecraft users. `{{uuid}}` and `{{name}}` can be used. By default, this uses the [MCHeads API](https://mc-heads.net).
+
+
+---
+
 #### `requireLinkForWhitelist`
 **Type**: `boolean`\
 **Default**: `false`
@@ -141,3 +184,8 @@ There are three placeholders that will be replaced with the respective values:
 - `{{USER}}`: the Minecraft username that tried to join and will get the message
 - `{{DISCORD}}`: the link to the Discord server as configured in [`discordLink`](#discordlink)
 - `{{CODE}}`: the link code the user needs to use with the [`/link` command](Commands#link) on Discord
+
+### Other Text
+
+The rest of the text used in AstralBot can be configured in `astralbot-text.toml`. The comments in that file will explain
+all the possible options.
